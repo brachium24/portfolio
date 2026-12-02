@@ -397,3 +397,9 @@ figure .frame img { margin: 0 auto; border-radius: 10px; }
   .about .buttons { margin-top: 36px; }
   .about .buttons + .smiley { margin-top: 64px; }
 }
+
+/* Case Studies on phones: less space above the section and under its intro */
+@media (max-width: 760px) {
+  #case-study { padding-top: 48px; }
+  #case-study .heading { margin-bottom: 36px; }
+}
