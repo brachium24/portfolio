@@ -79,3 +79,13 @@
     window.addEventListener("mousemove", light); // window, so it also works under the top bar
   });
 })();
+
+// Menu: on the home page, "Case Studies" looks selected while that section is in view
+(function () {
+  var sec = document.getElementById('case-study');
+  var link = document.querySelector('.nav nav a[href$="#case-study"]');
+  if (!sec || !link || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (entries) {
+    link.classList.toggle('on', entries[0].isIntersecting);
+  }, { rootMargin: '-45% 0px -45% 0px' }).observe(sec);
+})();
