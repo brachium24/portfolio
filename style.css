@@ -371,3 +371,7 @@ figure .frame img { margin: 0 auto; border-radius: 10px; }
 
 /* CV arrow: bold, accent colour */
 .nav nav a.cv span { color: var(--accent); font-weight: 700; -webkit-text-stroke: 0.6px currentColor; }
+
+/* Current section in the menu: accent and tilted, same as the hover state (no dot) */
+.nav nav a.on { color: var(--accent); transform: rotate(-6deg); }
+.nav nav a.on::after { content: none; }
