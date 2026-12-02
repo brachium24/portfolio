@@ -375,3 +375,16 @@ figure .frame img { margin: 0 auto; border-radius: 10px; }
 /* Current section in the menu: accent and tilted, same as the hover state (no dot) */
 .nav nav a.on { color: var(--accent); transform: rotate(-6deg); }
 .nav nav a.on::after { content: none; }
+
+/* Case Studies on phones: two small tiles per row, so corners and text scale down with them */
+@media (max-width: 760px) {
+  #case-study .tile { border-radius: 12px; }
+  #case-study .tile::before { box-shadow: inset 0 0 12px rgba(30, 32, 40, 0.10), inset 0 0 2px rgba(30, 32, 40, 0.06); }
+  #case-study .card h3 { white-space: normal; overflow: visible; text-overflow: clip; font-size: 17px; line-height: 1.25; margin-top: 12px; }
+  #case-study .card .sub { font-size: 13px; margin-top: 4px; }
+}
+@media (max-width: 760px) {
+  @supports (corner-shape: squircle) {
+    #case-study .tile { border-radius: 18px; }
+  }
+}
